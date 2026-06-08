@@ -56,6 +56,8 @@ directory. Common local install paths are:
 6. Commit and publish:
    - Use the `publish-open-source` skill for GitHub/Gitee repository creation and pushing.
    - Use token-free HTTPS remotes. Never put tokens in remote URLs, scripts, README, or logs.
+   - For Gitee, prefer opening the browser and manually creating a public personal repository first. The Gitee API may place repos under the "个人企业" UI even when the namespace is personal. After the user creates the repo in the exact desired personal location, add or update the token-free Gitee remote and push to it.
+   - If the user provides a Gitee URL such as `https://gitee.com/<user>/<repo>.git`, use that exact URL instead of creating another repository through the API.
    - Commit logically: code fixes, docs/video assets, and release metadata may be separate commits if large.
    - Push `main` to `github` and `gitee`; verify with `git ls-remote <remote> refs/heads/main`.
 

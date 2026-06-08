@@ -49,8 +49,11 @@
 ## Publishing Checklist
 
 - Commit only reviewed files.
+- For Gitee, open the browser and manually create a public personal repository in the exact desired Gitee location before pushing when the user cares about avoiding the "个人企业" UI placement.
+- If the user gives a Gitee remote URL, use that exact URL and skip API repository creation.
 - Push to GitHub and Gitee with normal non-force pushes.
 - Verify both remotes:
   - `git ls-remote github refs/heads/main`
   - `git ls-remote gitee refs/heads/main`
+- Verify Gitee anonymous access with the webpage or `GIT_TERMINAL_PROMPT=0 git ls-remote https://gitee.com/<user>/<repo>.git refs/heads/main`.
 - If the repo contains large videos, keep only the final MP4 and needed preview assets; ignore temporary frames.
