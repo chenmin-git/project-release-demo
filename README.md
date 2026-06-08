@@ -13,7 +13,9 @@ GitHub and Gitee.
 - Remotion demo video generation with JSON-driven scenes and `Caption[]`
   subtitle timing.
 - Roughly one-minute polished demo defaults when the user asks for a full demo.
-- README/release-material updates and token-safe GitHub/Gitee publishing.
+- README/release-material updates, including third-party API setup guidance and
+  top-of-title companion drawing assistant placement when relevant.
+- Token-safe GitHub/Gitee publishing.
 
 ## Install On A New Machine
 
