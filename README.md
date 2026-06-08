@@ -23,10 +23,12 @@ From a shell on the new machine:
 curl -fsSL https://raw.githubusercontent.com/chenmin-git/project-release-demo/main/scripts/install_on_new_machine.sh | bash
 ```
 
-If GitHub is unavailable, use the Gitee raw URL after the repository is mirrored:
+If GitHub raw access is unavailable, clone from Gitee first and run the local
+installer:
 
 ```bash
-curl -fsSL https://gitee.com/chenmin_1_2857135639/project-release-demo/raw/main/scripts/install_on_new_machine.sh | bash
+git clone https://gitee.com/chenmin_1_2857135639/project-release-demo.git /tmp/project-release-demo
+bash /tmp/project-release-demo/scripts/install_on_new_machine.sh
 ```
 
 The installer:
