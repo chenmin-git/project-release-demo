@@ -14,7 +14,8 @@ GitHub and Gitee.
   subtitle timing.
 - Roughly one-minute polished demo defaults when the user asks for a full demo.
 - README/release-material updates, including third-party API setup guidance and
-  top-of-title companion drawing assistant placement when relevant.
+  top-of-title author intro and companion drawing assistant placement when
+  relevant.
 - Token-safe GitHub/Gitee publishing.
 
 ## Install On A New Machine

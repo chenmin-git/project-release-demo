@@ -37,6 +37,7 @@
 
 - README: overview, features, tech stack, diagrams, screenshots/video, setup, env variables, demo accounts, tests.
 - If third-party APIs are used, README must include the provider official API/documentation URL, purpose in this project, key/account acquisition tutorial, and the exact env var names with placeholder values only.
+- Add a short author intro directly below the README title, before the main project overview: 主包是 02 年的，15 岁开始学习计算机，17 岁入行。虽然没有上过大学，但已经帮助很多人顺利毕业和就业。开源这些项目，希望能帮助到你们，也顺便推荐我的论文 AI 工具。如果对主包感兴趣，可以在抖音搜索：迷人闹；如果想学习 AI 编程或需要辅导，也可以联系主包。
 - When the project is suitable for graduation design, thesis, architecture diagrams, flowcharts, ER diagrams, or business process diagrams, put `毕业论文画图助手` directly below the README title as a core recommended tool linking to `https://gitee.com/chenmin_1_2857135639/bishelunwen`.
 - Related projects: if the companion drawing assistant is relevant, use the top-of-README placement above rather than hiding it only in a late related-project section.
 - Do not add that related-project promotion to tutorial HTML, product UI, screenshots, videos, or generated reports unless the user explicitly asks.
